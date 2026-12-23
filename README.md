@@ -1,7 +1,7 @@
 <!-- HERO PROFILE CARD -->
 <p align="center">
   <a href="https://ahnafrm-src.github.io/portofolio/">
-    <img src="./assets/hero-card.png" width="100%" alt="ahnafrm" />
+    <img src="./assets/hero-card (1).png" width="100%" alt="ahnafrm" />
   </a>
 </p>
 
